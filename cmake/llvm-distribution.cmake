@@ -47,6 +47,7 @@ set(LLVM_ENABLE_PROJECTS
     "clang-tools-extra"
     "llvm"
     "lld"
+    "flang"
     CACHE STRING "")
 
 set(LLVM_ENABLE_RUNTIMES "" CACHE STRING "")
@@ -155,6 +156,7 @@ set(LLVM_DEVELOPMENT_COMPONENTS
 
 set(LLVM_DISTRIBUTION_COMPONENTS
     clang
+    flang
     lld
     LTO
     clang-format
